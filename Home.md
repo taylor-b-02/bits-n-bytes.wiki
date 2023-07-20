@@ -1,5 +1,6 @@
 # Welcome to the Bits N Bytes wiki!
 
+[Example Wiki](https://github.com/appacademy-starters/express-project-planning-example)
 
 ## [API Documentation](https://github.com/taylor-b-02/bits-n-bytes/wiki/API-Documentation)
 List of API routes available.
