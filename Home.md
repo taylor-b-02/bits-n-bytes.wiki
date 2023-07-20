@@ -4,17 +4,17 @@
 ## [API Documentation](https://github.com/taylor-b-02/bits-n-bytes/wiki/API-Documentation)
 List of API routes available.
 
-## [Database Schema](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/Database-Schema)
+## [Database Schema](https://github.com/taylor-b-02/bits-n-bytes/wiki/Database-Schema)
 The schema to our database.
 
-## [Frontend Routes](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/Frontend-Routes-Documentation)
+## [Frontend Routes](https://github.com/taylor-b-02/bits-n-bytes/wiki/Frontend-Routes-Documentation)
 Documentation to all the frontend routes available to a user. 
 
-## [Feature List](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/Feature-List)
+## [Feature List](https://github.com/taylor-b-02/bits-n-bytes/wiki/Feature-List)
 List of features needed for the minimum viable product. 
 
-## [Redux Store Shape](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/Redux-Store-Shape)
+## [Redux Store Shape](https://github.com/taylor-b-02/bits-n-bytes/wiki/Redux-Store-Shape)
 List of slices of states in our Redux store
 
-## [User Stories](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/User-Stories)
+## [User Stories](https://github.com/taylor-b-02/bits-n-bytes/wiki/User-Stories)
 List of functionalities that users would expect to see in our app. 
