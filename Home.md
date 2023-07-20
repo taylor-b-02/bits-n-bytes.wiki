@@ -1,7 +1,7 @@
 # Welcome to the Bits N Bytes wiki!
 
 
-## [API Documentation](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/API-Documentation)
+## [API Documentation](https://github.com/taylor-b-02/bits-n-bytes/wiki/API-Documentation)
 List of API routes available.
 
 ## [Database Schema](https://github.com/kennethmanhonglee/picture-hosting-website/wiki/Database-Schema)
